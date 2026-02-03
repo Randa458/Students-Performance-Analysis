@@ -1,0 +1,16 @@
+# Data manipulation
+pandas
+numpy
+
+# Interactive dashboard and visualization
+matplotlib
+seaborn
+plotly
+dash
+dash-bootstrap-components
+
+# Jupyter Notebook
+jupyter
+
+# Optional for advanced analysis
+scikit-learn
